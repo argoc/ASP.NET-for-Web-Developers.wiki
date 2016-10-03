@@ -19,7 +19,7 @@
 * When you are ready to share your work:
 ** Issue these command line commands in a git bash/git cmd window:
 
-    cd <<path to root of your local copy of your repo>>
+    cd __path to root of your local copy of your repo__
     # see what files are listed; you may choose to edit .gitignore to make some go away; 
     # repeat git status until you like what you see listed
     git status
