@@ -19,21 +19,22 @@
 * When you are ready to share your work:
 ** Issue these command line commands in a git bash/git cmd window:
 
+<pre>
     cd path-to-root-of-your-local-copy-of-your-repo
-    \# see what files are listed; you may choose to edit .gitignore to make some go away; 
-    \# repeat git status until you like what you see listed
+    # see what files are listed; you may choose to edit .gitignore to make some go away; 
+    # repeat git status until you like what you see listed
     git status
-    \# add all the files listed (if you only want some, you can list them explicitly instead of using . for all)
+    # add all the files listed (if you only want some, you can list them explicitly instead of using . for all)
     git add . 
-    \# now "commit" the change to the local repo, to stage it for github
+    # now "commit" the change to the local repo, to stage it for github
     git commit -m "reason for the commit (changes since last commit, briefly)"
-    \# now push them to github
+    # now push them to github
     git push origin master
-    \# if that failed due to someone else committing to github, then you need to do this:
+    # if that failed due to someone else committing to github, then you need to do this:
     git pull origin master
-    \# and you may have merges to resolve should this happen. the git pull will tell you
-    \# and git status may also tell you
-
+    # and you may have merges to resolve should this happen. the git pull will tell you
+    # and git status may also tell you
+</pre>
 ** Note that in Git for Desktop, it would be ready to go, but it will commit all added files, so you may need to create the .gitignore directly in the directory to have Git for Desktop list only the files you want committed. They have good [user documentation](https://help.github.com/desktop/guides/) and you may find what you need in the on-screen menus and tools. You don't edit files from within GfD, you use GfD to coordinate with GitHub. AsciiDocFX or a plain text editor are used to edit your files.
 ** For help with merging two peoples' changes see [git-merge](https://git-scm.com/docs/git-merge) on what merge conflicts look like; typically you can find and edit the file to make the appropriate merge of overlapping changes.
 
