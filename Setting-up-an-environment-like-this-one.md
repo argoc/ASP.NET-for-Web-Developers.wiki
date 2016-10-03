@@ -16,16 +16,15 @@
 * [clone that repo onto your local machine](https://help.github.com/articles/cloning-a-repository/) : do this with a git clone or GfD so that the remote repo is now known as "origin" on your machine.
 * teach your local repo about file types you don't want in GitHub such as .xml, .pdf, and .html files (generated files) [using .gitignore](https://help.github.com/articles/ignoring-files/). You can modify this file as you find more files you don't want copied to the master. It makes add/commit/push cycles easier.
 * start making your book, using the location that you cloned the repo to on your machine (AsciiDocFX doesn't know anything about Git, and vice-versa). The template book in AsciiDocFX is actually a very good example to start from, it does a bit of everything in each of its chapters. There's also a cheatsheet built into the menu choices, and google is pretty useful too for figuring out how to do XYZ in AsciiDoc.
-* When you are ready to share your work:
-
-** Issue these command line commands in a git bash/git cmd window:
+* When you are ready to share your work, issue these command line commands in a git bash/git cmd window:
 
 <pre>
     cd path-to-root-of-your-local-copy-of-your-repo
     # see what files are listed; you may choose to edit .gitignore to make some go away; 
     # repeat git status until you like what you see listed
     git status
-    # add all the files listed (if you only want some, you can list them explicitly instead of using . for all)
+    # add all the files listed (if you only want some, 
+    # you can list them explicitly instead of using . for all)
     git add . 
     # now "commit" the change to the local repo, to stage it for github
     git commit -m "reason for the commit (changes since last commit, briefly)"
@@ -37,8 +36,9 @@
     # and git status may also tell you
 </pre>
 
-** Note that in Git for Desktop, it would be ready to go, but it will commit all added files, so you may need to create the .gitignore directly in the directory to have Git for Desktop list only the files you want committed. They have good [user documentation](https://help.github.com/desktop/guides/) and you may find what you need in the on-screen menus and tools. You don't edit files from within GfD, you use GfD to coordinate with GitHub. AsciiDocFX or a plain text editor are used to edit your files.
+* Note that in Git for Desktop, it would be ready to go, but it will commit all added files, so you may need to create the .gitignore directly in the directory to have Git for Desktop list only the files you want committed. They have good [user documentation](https://help.github.com/desktop/guides/) and you may find what you need in the on-screen menus and tools. You don't edit files from within GfD, you use GfD to coordinate with GitHub. AsciiDocFX or a plain text editor are used to edit your files.
 
-** For help with merging two peoples' changes see [git-merge](https://git-scm.com/docs/git-merge) on what merge conflicts look like; typically you can find and edit the file to make the appropriate merge of overlapping changes.
+* For help with merging two peoples' changes see [git-merge](https://git-scm.com/docs/git-merge) on what merge conflicts look like; typically you can find and edit the file to make the appropriate merge of overlapping changes.
 
 If you want to read more about working with your central github repo, see [Working With Remotes @git.com](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
+
